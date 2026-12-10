@@ -1,0 +1,19 @@
+# Terraform: state and plan files can contain credentials
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Keys, kubeconfigs and unencrypted secrets
+*.pem
+*.key
+*kubeconfig*
+*.unsealed.yaml
+.env
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
