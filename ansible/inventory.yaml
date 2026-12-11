@@ -1,0 +1,12 @@
+"all":
+  "children":
+    "agent":
+      "hosts":
+        "k3s-agent-1":
+          "ansible_host": "192.168.178.212"
+        "k3s-agent-2":
+          "ansible_host": "192.168.178.213"
+    "server":
+      "hosts":
+        "k3s-server":
+          "ansible_host": "192.168.178.211"
