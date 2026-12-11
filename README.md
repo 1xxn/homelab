@@ -11,8 +11,8 @@ provisioning, GitOps, monitoring, SLOs and incident handling.
 ## status
 
 - [x] Workstation and repository
-- [ ] Proxmox VE as a Hyper-V VM
-- [ ] VMs with Terraform
+- [x] Proxmox VE as a Hyper-V VM
+- [x] VMs with Terraform
 - [ ] k3s with Ansible
 - [ ] GitOps with Argo CD
 - [ ] Monitoring, SLOs and alerting
