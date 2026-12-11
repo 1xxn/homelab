@@ -1,0 +1,23 @@
+# roles/common/tasks/main.yaml
+- name: Upgrade all packages
+  ansible.builtin.apt:
+    update_cache: true
+    cache_valid_time: 3600
+    upgrade: dist
+
+- name: Install base packages
+  ansible.builtin.apt:
+    name:
+      - curl
+      - jq
+    state: present
+
+- name: Check if a reboot is required
+  ansible.builtin.stat:
+    path: /var/run/reboot-required
+  register: common_reboot_required
+
+- name: Reboot after kernel updates
+  ansible.builtin.reboot:
+    msg: Reboot after package upgrades
+  when: common_reboot_required.stat.exists
