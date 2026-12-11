@@ -1,0 +1,6 @@
+# group_vars/all.yaml
+# k3s release to install: https://github.com/k3s-io/k3s/releases
+k3s_version: v1.37.3+k3s1
+
+# IP of the k3s server, taken from the inventory
+k3s_server_ip: "{{ hostvars[groups['server'][0]]['ansible_host'] }}"

@@ -1,0 +1,17 @@
+- name: Prepare all nodes
+  hosts: all
+  become: true
+  roles:
+    - common
+
+- name: Setup the k3s server
+  hosts: server
+  become: true
+  roles:
+    - k3s_server
+
+- name: Join the k3s agents
+  hosts: agent
+  become: true
+  roles:
+    - k3s_agent
