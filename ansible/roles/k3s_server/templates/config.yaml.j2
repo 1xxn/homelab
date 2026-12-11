@@ -1,0 +1,6 @@
+# roles/k3s_server/templates/config.yaml.j2
+# Managed by Ansible. Manual changes are overwritten.
+node-ip: {{ ansible_host }}
+tls-san:
+  - {{ ansible_host }}
+write-kubeconfig-mode: "0600"
